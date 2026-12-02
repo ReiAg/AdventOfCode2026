@@ -1,0 +1,18 @@
+# Installed languages on this machine (uncommented = in the pool)
+# Go (Day 1)
+Python
+JavaScript
+TypeScript
+Rust
+C
+# C++ (used)
+Java
+C#
+F#
+Haskell
+Perl
+Lua
+Scheme (Guile)
+AWK
+SQL (SQLite)
+Bash
