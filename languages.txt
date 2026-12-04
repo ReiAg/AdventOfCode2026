@@ -7,7 +7,7 @@ Rust
 C
 # C++ (used)
 Java
-C#
+# C# (used)
 F#
 Haskell
 Perl
